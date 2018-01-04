@@ -1,0 +1,1 @@
+https://www.facebook.com/notes/kevin-lee/%EA%B3%BC%EA%B1%B0-java-closure%EC%9D%98-non-local-variable%EC%9D%B4-final%EC%9D%B4%EC%96%B4%EC%95%BC-%ED%95%98%EB%8A%94%EA%B2%83%EC%97%90-%EB%8C%80%ED%95%9C-%ED%86%A0%EB%A1%A0%EC%9D%B4-%EC%9D%B4%EB%A4%84%EC%A7%84-%ED%98%84%EC%9E%A5/517870281888767/
